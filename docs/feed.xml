@@ -4,18 +4,28 @@
   <id>https://islandirie.github.io/my-rss-feed/</id>
   <link href="https://islandirie.github.io/my-rss-feed/"/>
   <link rel="self" href="https://islandirie.github.io/my-rss-feed/feed.xml"/>
-  <updated>2026-11-29T07:03:29Z</updated>
+  <updated>2026-11-30T07:06:27Z</updated>
   <author><name>islandirie</name></author>
   <entry>
+    <id>tag:my-rss-feed,2026-11-30:daily-digest</id>
+    <title>Daily Digest 2026-11-30: Show HN: Teaching agents your secure development p; Show HN: Keen, the Key Evidence Engine (Open Sourc; Show HN: MinGent – A supply-chain-resistant AI age</title>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <link href="https://islandirie.github.io/my-rss-feed/daily/2026-11-30.html"/>
+    <content type="html">&lt;p&gt;&lt;b&gt;Show HN: Teaching agents your secure development practices over MCP&lt;/b&gt; — Expanding what LLMs can interact with — relevant if you're building or using agentic pipelines. &lt;a href="https://zeroquarry.com/research/skills-over-mcp/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Show HN: Keen, the Key Evidence Engine (Open Source ISMS/GRC Tool)&lt;/b&gt; — New release or open-sourced project — quick scan to see if it belongs in your toolkit. &lt;a href="https://keen.cloud"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Show HN: MinGent – A supply-chain-resistant AI agent for Windows&lt;/b&gt; — Agentic tools are changing how software gets built — worth knowing what's newly available and battle-tested. &lt;a href="https://mingent.org/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison&lt;/b&gt; — Curated audio for your commute — scan the episode summary to decide if it earns queue time. &lt;a href="https://simonwillison.net/2026/Nov/29/lennys-podcast/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;sqlite-utils 4.2.2&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://simonwillison.net/2026/Nov/29/sqlite-utils/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;ISC Stormcast For Monday, November 30th, 2026 https://isc.sans.edu/podcastdetail/10196, (Mon, Nov 30th)&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://isc.sans.edu/diary/rss/33558"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Backdoored PHP Obfuscator, (Sun, Nov 29th)&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://isc.sans.edu/diary/rss/33556"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;TWiT 1112: Golden Retriever Energy - NVIDIA Shakeup, AI Solves P=NP(?), 1Password &amp;amp; US Air Force Hacked&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://twit.tv/shows/this-week-in-tech/episodes/1112"&gt;Read&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <id>tag:my-rss-feed,2026-11-29:daily-digest</id>
-    <title>Daily Digest 2026-11-29: Show HN: Appstore for your AI (that also checks fo; Show HN: We audited 32 open-source apps; 26 pay fo; Show HN: Interactive model benchmarks from routing</title>
+    <title>Daily Digest 2026-11-29: </title>
     <updated>2026-11-29T00:00:00Z</updated>
     <link href="https://islandirie.github.io/my-rss-feed/daily/2026-11-29.html"/>
-    <content type="html">&lt;p&gt;&lt;b&gt;Show HN: Appstore for your AI (that also checks for malware)&lt;/b&gt; — Agentic tools are changing how software gets built — worth knowing what's newly available and battle-tested. &lt;a href="https://calyban.com/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Show HN: We audited 32 open-source apps; 26 pay for LLM tokens they don't need&lt;/b&gt; — New or updated LLM releases affect tool choices across your entire stack — from IDE copilots to pipeline automation. &lt;a href="https://lmwarden.com/leanprompt/audits/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Show HN: Interactive model benchmarks from routing real development work&lt;/b&gt; — Benchmarks cut through the hype — useful for choosing which model or tool to actually rely on. &lt;a href="https://oreshkin-model-atlas.cybertest.workers.dev/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Code-driven AI illustrations are more useful than images from dedicated image models&lt;/b&gt; — New release or open-sourced project — quick scan to see if it belongs in your toolkit. &lt;a href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;datasette-charts-pie 0.1a0&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://simonwillison.net/2026/Nov/28/datasette-charts-pie/"&gt;Read&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html"></content>
   </entry>
   <entry>
     <id>tag:my-rss-feed,2026-11-28:daily-digest</id>
@@ -211,13 +221,6 @@
     <title>Daily Digest 2026-11-01: </title>
     <updated>2026-11-01T00:00:00Z</updated>
     <link href="https://islandirie.github.io/my-rss-feed/daily/2026-11-01.html"/>
-    <content type="html"></content>
-  </entry>
-  <entry>
-    <id>tag:my-rss-feed,2026-10-31:daily-digest</id>
-    <title>Daily Digest 2026-10-31: </title>
-    <updated>2026-10-31T00:00:00Z</updated>
-    <link href="https://islandirie.github.io/my-rss-feed/daily/2026-10-31.html"/>
     <content type="html"></content>
   </entry>
 </feed>
