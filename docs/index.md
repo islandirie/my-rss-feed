@@ -9,6 +9,7 @@ security news, SWE insights and podcasts.
 
 ## Recent Digests
 
+- [Thursday, December 3 2026](daily/2026-12-03.md)
 - [Wednesday, December 2 2026](daily/2026-12-02.md)
 - [Tuesday, December 1 2026](daily/2026-12-01.md)
 - [Monday, November 30 2026](daily/2026-11-30.md)
@@ -38,7 +39,6 @@ security news, SWE insights and podcasts.
 - [Friday, November 6 2026](daily/2026-11-06.md)
 - [Thursday, November 5 2026](daily/2026-11-05.md)
 - [Wednesday, November 4 2026](daily/2026-11-04.md)
-- [Tuesday, November 3 2026](daily/2026-11-03.md)
 
 ---
 
