@@ -4,23 +4,30 @@
   <id>https://islandirie.github.io/my-rss-feed/</id>
   <link href="https://islandirie.github.io/my-rss-feed/"/>
   <link rel="self" href="https://islandirie.github.io/my-rss-feed/feed.xml"/>
-  <updated>2026-12-10T07:07:39Z</updated>
+  <updated>2026-12-11T07:04:51Z</updated>
   <author><name>islandirie</name></author>
   <entry>
+    <id>tag:my-rss-feed,2026-12-11:daily-digest</id>
+    <title>Daily Digest 2026-12-11: Show HN: Mirabase – Dropbox for Agents is now open; NemesIIS Update: What are our honeypots seeing so ; Quoting Claude Model 4</title>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <link href="https://islandirie.github.io/my-rss-feed/daily/2026-12-11.html"/>
+    <content type="html">&lt;p&gt;&lt;b&gt;Show HN: Mirabase – Dropbox for Agents is now open source&lt;/b&gt; — Agentic tools are changing how software gets built — worth knowing what's newly available and battle-tested. &lt;a href="https://github.com/mirabase/mirabase"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748), (Thu, Dec 10th)&lt;/b&gt; — Active threat or newly disclosed vulnerability — assess whether it affects your environment. &lt;a href="https://isc.sans.edu/diary/rss/33600"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Quoting Claude Model 4&lt;/b&gt; — New or updated LLM releases affect tool choices across your entire stack — from IDE copilots to pipeline automation. &lt;a href="https://simonwillison.net/2026/Dec/10/claude-model-4/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;No Dumb Questions: What is local AI? Isn't ChatGPT already on my laptop?&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://stackoverflow.blog/2026/12/10/no-dumb-questions-local-ai/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)&lt;/b&gt; — Active threat or newly disclosed vulnerability — assess whether it affects your environment. &lt;a href="https://isc.sans.edu/diary/rss/33604"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Federated anchors: Simplifying Linkerd multicluster trust and certificate rotation&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://www.cncf.io/blog/2026/12/10/federated-anchors-simplifying-linkerd-multicluster-trust-and-certificate-rotation/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Show HN: Zero-SDK WebGL2 Live2D Studio – 47-layer rig, ARKit 52, MCP driver&lt;/b&gt; — Expanding what LLMs can interact with — relevant if you're building or using agentic pipelines. &lt;a href="https://github.com/Misakago/langcore-live2d-studio"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;New updates to SynthID Detector&lt;/b&gt; — New release or open-sourced project — quick scan to see if it belongs in your toolkit. &lt;a href="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;The Pulse: Anthropic &amp;amp; Microsoft teaming up to stop capable open models?&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Show HN: Lingey Ping – A giant bamboo swing you can ride in the browser&lt;/b&gt; — Community-vetted signal from Hacker News — high upvote-to-age ratio means the engineering community found it worth reading. &lt;a href="https://lingey-ping.vercel.app"&gt;Read&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <id>tag:my-rss-feed,2026-12-10:daily-digest</id>
-    <title>Daily Digest 2026-12-10: CNCF Announces KubeCon + CloudNativeCon Europe 202; Running local LLMs like Qwen inside Datasette to a; Try your Google AI Ultra plan in eligible coding a</title>
+    <title>Daily Digest 2026-12-10: </title>
     <updated>2026-12-10T00:00:00Z</updated>
     <link href="https://islandirie.github.io/my-rss-feed/daily/2026-12-10.html"/>
-    <content type="html">&lt;p&gt;&lt;b&gt;CNCF Announces KubeCon + CloudNativeCon Europe 2027 Schedule&lt;/b&gt; — Agentic tools are changing how software gets built — worth knowing what's newly available and battle-tested. &lt;a href="https://www.cncf.io/announcements/2026/12/09/cncf-announces-kubecon-cloudnativecon-europe-2027-schedule/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)&lt;/b&gt; — New or updated LLM releases affect tool choices across your entire stack — from IDE copilots to pipeline automation. &lt;a href="https://simonwillison.net/2026/Dec/9/running-local-llms/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Try your Google AI Ultra plan in eligible coding agents&lt;/b&gt; — New or updated LLM releases affect tool choices across your entire stack — from IDE copilots to pipeline automation. &lt;a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)&lt;/b&gt; — Active threat or newly disclosed vulnerability — assess whether it affects your environment. &lt;a href="https://isc.sans.edu/diary/rss/33592"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;datasette-llama-server 0.1a0&lt;/b&gt; — New or updated LLM releases affect tool choices across your entire stack — from IDE copilots to pipeline automation. &lt;a href="https://simonwillison.net/2026/Dec/9/datasette-llama-server/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Zero-Trust Telemetry: Stopping AI-powered poisoning attacks on observability pipelines&lt;/b&gt; — Better visibility into your systems — new tooling or standards that reduce MTTR. &lt;a href="https://www.cncf.io/blog/2026/12/09/zero-trust-telemetry-stopping-ai-powered-poisoning-attacks-on-observability-pipelines/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Why are we taking AI executives seriously?&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://news.ycombinator.com/item?id=50822944"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Ask HN: What are the best resources/examples for writing well?&lt;/b&gt; — New or updated LLM releases affect tool choices across your entire stack — from IDE copilots to pipeline automation. &lt;a href="https://news.ycombinator.com/item?id=50820868"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Building a bare-metal cloud provider with 48 people: Railway&lt;/b&gt; — Curated audio for your commute — scan the episode summary to decide if it earns queue time. &lt;a href="https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day&lt;/b&gt; — Active threat or newly disclosed vulnerability — assess whether it affects your environment. &lt;a href="https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/"&gt;Read&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html"></content>
   </entry>
   <entry>
     <id>tag:my-rss-feed,2026-12-09:daily-digest</id>
@@ -216,13 +223,6 @@
     <title>Daily Digest 2026-11-12: </title>
     <updated>2026-11-12T00:00:00Z</updated>
     <link href="https://islandirie.github.io/my-rss-feed/daily/2026-11-12.html"/>
-    <content type="html"></content>
-  </entry>
-  <entry>
-    <id>tag:my-rss-feed,2026-11-11:daily-digest</id>
-    <title>Daily Digest 2026-11-11: </title>
-    <updated>2026-11-11T00:00:00Z</updated>
-    <link href="https://islandirie.github.io/my-rss-feed/daily/2026-11-11.html"/>
     <content type="html"></content>
   </entry>
 </feed>
