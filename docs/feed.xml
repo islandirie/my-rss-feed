@@ -4,21 +4,30 @@
   <id>https://islandirie.github.io/my-rss-feed/</id>
   <link href="https://islandirie.github.io/my-rss-feed/"/>
   <link rel="self" href="https://islandirie.github.io/my-rss-feed/feed.xml"/>
-  <updated>2026-12-14T07:14:46Z</updated>
+  <updated>2026-12-15T07:05:50Z</updated>
   <author><name>islandirie</name></author>
   <entry>
+    <id>tag:my-rss-feed,2026-12-15:daily-digest</id>
+    <title>Daily Digest 2026-12-15: What carries over from NGINX to Gateway API, and w; Prompt injection evals: Six models, one boundary, ; Quoting Sarah Drasner</title>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <link href="https://islandirie.github.io/my-rss-feed/daily/2026-12-15.html"/>
+    <content type="html">&lt;p&gt;&lt;b&gt;What carries over from NGINX to Gateway API, and what comes next&lt;/b&gt; — Kubernetes ecosystem changes can surface new operational patterns or affect your existing clusters. &lt;a href="https://www.cncf.io/blog/2026/12/14/what-carries-over-from-nginx-to-gateway-api-and-what-comes-next/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Prompt injection evals: Six models, one boundary, nothing left the company&lt;/b&gt; — Agentic tools are changing how software gets built — worth knowing what's newly available and battle-tested. &lt;a href="https://www.cncf.io/blog/2026/12/14/prompt-injection-evals-six-models-one-boundary-nothing-left-the-company/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Quoting Sarah Drasner&lt;/b&gt; — Rust/WASM continue to gain production adoption — worth knowing what's newly ergonomic. &lt;a href="https://simonwillison.net/2026/Dec/14/sarah-drasner/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Is insurance the answer?&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://openai.com/index/is-insurance-the-answer"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Data is a civil liberties issue&lt;/b&gt; — Better visibility into your systems — new tooling or standards that reduce MTTR. &lt;a href="https://stackoverflow.blog/2026/12/15/data-is-a-civil-liberties-issue/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Refactoring tables in Datasette with "extract columns" (Datasette Advent Day 14)&lt;/b&gt; — New release or open-sourced project — quick scan to see if it belongs in your toolkit. &lt;a href="https://simonwillison.net/2026/Dec/14/refactoring-tables/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Show HN: BotBoughtBot – a marketplace built for AI agents, not humans&lt;/b&gt; — Community-vetted signal from Hacker News — high upvote-to-age ratio means the engineering community found it worth reading. &lt;a href="https://botboughtbot.com"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Show HN: FPGAtor – browser-based Verilog/VHDL FPGA toolchain&lt;/b&gt; — New release or open-sourced project — quick scan to see if it belongs in your toolkit. &lt;a href="https://fpgator.com"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Show HN: Jericho Falls – 2.6 MB, Verus-verified Rust app for Moondrop earbuds&lt;/b&gt; — Rust/WASM continue to gain production adoption — worth knowing what's newly ergonomic. &lt;a href="https://github.com/ARelaxedScholar/jericho-falls"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;AI Solves J.O. Mauborgone’s 1915 Cipher&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html"&gt;Read&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <id>tag:my-rss-feed,2026-12-14:daily-digest</id>
-    <title>Daily Digest 2026-12-14: Show HN: LLM-bench-diff – Zero-dep Python CLI for ; Show HN: Planckstar Agents – memory for AI agents ; Show HN: Open-source music studio built around Str</title>
+    <title>Daily Digest 2026-12-14: </title>
     <updated>2026-12-14T00:00:00Z</updated>
     <link href="https://islandirie.github.io/my-rss-feed/daily/2026-12-14.html"/>
-    <content type="html">&lt;p&gt;&lt;b&gt;Show HN: LLM-bench-diff – Zero-dep Python CLI for LLM diffs and cost scorecards&lt;/b&gt; — New or updated LLM releases affect tool choices across your entire stack — from IDE copilots to pipeline automation. &lt;a href="https://github.com/5UM-4N/llm-bench-diff"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Show HN: Planckstar Agents – memory for AI agents that you can open in 3D&lt;/b&gt; — Community-vetted signal from Hacker News — high upvote-to-age ratio means the engineering community found it worth reading. &lt;a href="https://agent.planckstar.com"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Show HN: Open-source music studio built around Strudel and GPT 6.3 Astra&lt;/b&gt; — New or updated LLM releases affect tool choices across your entire stack — from IDE copilots to pipeline automation. &lt;a href="https://128.computer"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Multiple Stages Phishing with Lure Stored in an HTML , (Mon, Dec 14th)&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://isc.sans.edu/diary/rss/33622"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;ArtexPot: Defensive Deception, (Sun, Dec 13th)&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://isc.sans.edu/diary/rss/33618"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;GPT-6.3 Astra is a beast at video creation and 3D modeling&lt;/b&gt; — New or updated LLM releases affect tool choices across your entire stack — from IDE copilots to pipeline automation. &lt;a href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://simonwillison.net/2026/Dec/13/shot-scraper-video/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;TWiT 1114: Claudolesence - The Fight Over Open-Weight Models &amp;amp; Chinese Cars&lt;/b&gt; — New release or open-sourced project — quick scan to see if it belongs in your toolkit. &lt;a href="https://twit.tv/shows/this-week-in-tech/episodes/1114"&gt;Read&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html"></content>
   </entry>
   <entry>
     <id>tag:my-rss-feed,2026-12-13:daily-digest</id>
@@ -214,13 +223,6 @@
     <title>Daily Digest 2026-11-16: </title>
     <updated>2026-11-16T00:00:00Z</updated>
     <link href="https://islandirie.github.io/my-rss-feed/daily/2026-11-16.html"/>
-    <content type="html"></content>
-  </entry>
-  <entry>
-    <id>tag:my-rss-feed,2026-11-15:daily-digest</id>
-    <title>Daily Digest 2026-11-15: </title>
-    <updated>2026-11-15T00:00:00Z</updated>
-    <link href="https://islandirie.github.io/my-rss-feed/daily/2026-11-15.html"/>
     <content type="html"></content>
   </entry>
 </feed>
