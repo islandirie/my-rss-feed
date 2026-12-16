@@ -4,23 +4,30 @@
   <id>https://islandirie.github.io/my-rss-feed/</id>
   <link href="https://islandirie.github.io/my-rss-feed/"/>
   <link rel="self" href="https://islandirie.github.io/my-rss-feed/feed.xml"/>
-  <updated>2026-12-15T07:05:50Z</updated>
+  <updated>2026-12-16T07:03:18Z</updated>
   <author><name>islandirie</name></author>
   <entry>
+    <id>tag:my-rss-feed,2026-12-16:daily-digest</id>
+    <title>Daily Digest 2026-12-16: Show HN: RS HashGentic-CLI Coding Agent, Built by ; What’s on the agenda in Barcelona? The KubeCon + C; One dev, a new language, three months: the story o</title>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <link href="https://islandirie.github.io/my-rss-feed/daily/2026-12-16.html"/>
+    <content type="html">&lt;p&gt;&lt;b&gt;Show HN: RS HashGentic-CLI Coding Agent, Built by Rust, Compatible with Ollama&lt;/b&gt; — Rust/WASM continue to gain production adoption — worth knowing what's newly ergonomic. &lt;a href="https://github.com/Hash-7777/HashGentic-CLI"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;What’s on the agenda in Barcelona? The KubeCon + CloudNativeCon Europe 2027 schedule is live&lt;/b&gt; — Agentic tools are changing how software gets built — worth knowing what's newly available and battle-tested. &lt;a href="https://www.cncf.io/blog/2026/12/15/whats-on-the-agenda-in-barcelona-the-kubecon-cloudnativecon-europe-2027-schedule-is-live/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;One dev, a new language, three months: the story of Exact&lt;/b&gt; — New or updated LLM releases affect tool choices across your entire stack — from IDE copilots to pipeline automation. &lt;a href="https://newsletter.pragmaticengineer.com/p/exact-deepdive"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;How GitHub Copilot Fusion can save energy on coding agent tasks&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Show HN: Free 100% offline auditor for Claude/Cursor MCP security configs&lt;/b&gt; — New or updated LLM releases affect tool choices across your entire stack — from IDE copilots to pipeline automation. &lt;a href="https://tranhoangtu-it.github.io/mcp-shield/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;AI Attack Tools are Making Margin Calls on Tech Debt&lt;/b&gt; — Active threat or newly disclosed vulnerability — assess whether it affects your environment. &lt;a href="https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Fragments: December 15&lt;/b&gt; — Agentic tools are changing how software gets built — worth knowing what's newly available and battle-tested. &lt;a href="https://martinfowler.com/fragments/2026-12-15.html"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Joint Statement on sorona.xyz and Vulnerability Disclosures&lt;/b&gt; — Kubernetes ecosystem changes can surface new operational patterns or affect your existing clusters. &lt;a href="https://kubernetes.io/blog/2026/12/15/sorona-statement/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Dynamic Weird Machine Programming&lt;/b&gt; — New or updated LLM releases affect tool choices across your entire stack — from IDE copilots to pipeline automation. &lt;a href="https://openai.com/index/dynamic-weird-machine-programming"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;AI use is accelerating. So is the gap between companies.&lt;/b&gt; — Agentic tools are changing how software gets built — worth knowing what's newly available and battle-tested. &lt;a href="https://openai.com/index/enterprise-ai-in-2027"&gt;Read&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <id>tag:my-rss-feed,2026-12-15:daily-digest</id>
-    <title>Daily Digest 2026-12-15: What carries over from NGINX to Gateway API, and w; Prompt injection evals: Six models, one boundary, ; Quoting Sarah Drasner</title>
+    <title>Daily Digest 2026-12-15: </title>
     <updated>2026-12-15T00:00:00Z</updated>
     <link href="https://islandirie.github.io/my-rss-feed/daily/2026-12-15.html"/>
-    <content type="html">&lt;p&gt;&lt;b&gt;What carries over from NGINX to Gateway API, and what comes next&lt;/b&gt; — Kubernetes ecosystem changes can surface new operational patterns or affect your existing clusters. &lt;a href="https://www.cncf.io/blog/2026/12/14/what-carries-over-from-nginx-to-gateway-api-and-what-comes-next/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Prompt injection evals: Six models, one boundary, nothing left the company&lt;/b&gt; — Agentic tools are changing how software gets built — worth knowing what's newly available and battle-tested. &lt;a href="https://www.cncf.io/blog/2026/12/14/prompt-injection-evals-six-models-one-boundary-nothing-left-the-company/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Quoting Sarah Drasner&lt;/b&gt; — Rust/WASM continue to gain production adoption — worth knowing what's newly ergonomic. &lt;a href="https://simonwillison.net/2026/Dec/14/sarah-drasner/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Is insurance the answer?&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://openai.com/index/is-insurance-the-answer"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Data is a civil liberties issue&lt;/b&gt; — Better visibility into your systems — new tooling or standards that reduce MTTR. &lt;a href="https://stackoverflow.blog/2026/12/15/data-is-a-civil-liberties-issue/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Refactoring tables in Datasette with "extract columns" (Datasette Advent Day 14)&lt;/b&gt; — New release or open-sourced project — quick scan to see if it belongs in your toolkit. &lt;a href="https://simonwillison.net/2026/Dec/14/refactoring-tables/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Show HN: BotBoughtBot – a marketplace built for AI agents, not humans&lt;/b&gt; — Community-vetted signal from Hacker News — high upvote-to-age ratio means the engineering community found it worth reading. &lt;a href="https://botboughtbot.com"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Show HN: FPGAtor – browser-based Verilog/VHDL FPGA toolchain&lt;/b&gt; — New release or open-sourced project — quick scan to see if it belongs in your toolkit. &lt;a href="https://fpgator.com"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Show HN: Jericho Falls – 2.6 MB, Verus-verified Rust app for Moondrop earbuds&lt;/b&gt; — Rust/WASM continue to gain production adoption — worth knowing what's newly ergonomic. &lt;a href="https://github.com/ARelaxedScholar/jericho-falls"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;AI Solves J.O. Mauborgone’s 1915 Cipher&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html"&gt;Read&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html"></content>
   </entry>
   <entry>
     <id>tag:my-rss-feed,2026-12-14:daily-digest</id>
@@ -216,13 +223,6 @@
     <title>Daily Digest 2026-11-17: </title>
     <updated>2026-11-17T00:00:00Z</updated>
     <link href="https://islandirie.github.io/my-rss-feed/daily/2026-11-17.html"/>
-    <content type="html"></content>
-  </entry>
-  <entry>
-    <id>tag:my-rss-feed,2026-11-16:daily-digest</id>
-    <title>Daily Digest 2026-11-16: </title>
-    <updated>2026-11-16T00:00:00Z</updated>
-    <link href="https://islandirie.github.io/my-rss-feed/daily/2026-11-16.html"/>
     <content type="html"></content>
   </entry>
 </feed>
