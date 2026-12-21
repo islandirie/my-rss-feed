@@ -4,23 +4,27 @@
   <id>https://islandirie.github.io/my-rss-feed/</id>
   <link href="https://islandirie.github.io/my-rss-feed/"/>
   <link rel="self" href="https://islandirie.github.io/my-rss-feed/feed.xml"/>
-  <updated>2026-12-20T07:02:52Z</updated>
+  <updated>2026-12-21T07:03:12Z</updated>
   <author><name>islandirie</name></author>
   <entry>
+    <id>tag:my-rss-feed,2026-12-21:daily-digest</id>
+    <title>Daily Digest 2026-12-21: Show HN: Open-source guardrails for AI coding agen; TWiT 1115: AI Ponytail - 81 US Government Agencies; #507 – Anthropic, Claude, Claude Code, AI Agents &amp;</title>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <link href="https://islandirie.github.io/my-rss-feed/daily/2026-12-21.html"/>
+    <content type="html">&lt;p&gt;&lt;b&gt;Show HN: Open-source guardrails for AI coding agents&lt;/b&gt; — New or updated LLM releases affect tool choices across your entire stack — from IDE copilots to pipeline automation. &lt;a href="https://github.com/sigmashakeinc/sigmashake"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;TWiT 1115: AI Ponytail - 81 US Government Agencies Hacked via IIS Vulnerability&lt;/b&gt; — Active threat or newly disclosed vulnerability — assess whether it affects your environment. &lt;a href="https://twit.tv/shows/this-week-in-tech/episodes/1115"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;#507 – Anthropic, Claude, Claude Code, AI Agents &amp;amp; the Future of Programming&lt;/b&gt; — New or updated LLM releases affect tool choices across your entire stack — from IDE copilots to pipeline automation. &lt;a href="https://lexfridman.com/boris-cherny-katelyn-lesse/?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=boris-cherny-katelyn-lesse"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Show HN: SillyBench, A benchmark that tests AI models as cricket tacticians&lt;/b&gt; — Benchmarks cut through the hype — useful for choosing which model or tool to actually rely on. &lt;a href="https://sillybench.com/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Show HN: Pristine SDK – turn any OpenAPI spec into a pristine SDK&lt;/b&gt; — Community-vetted signal from Hacker News — high upvote-to-age ratio means the engineering community found it worth reading. &lt;a href="https://github.com/isaacus-dev/pristine-sdk"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;The Web Component (Datasette Advent Day 20)&lt;/b&gt; — Rust/WASM continue to gain production adoption — worth knowing what's newly ergonomic. &lt;a href="https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://isc.sans.edu/diary/rss/33642"&gt;Read&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <id>tag:my-rss-feed,2026-12-20:daily-digest</id>
-    <title>Daily Digest 2026-12-20: Quoting Maciej Cegłowski; Show HN: Xibe – a coding agent that starts in 47ms; How datasette.io (and the Datasette advent calenda</title>
+    <title>Daily Digest 2026-12-20: </title>
     <updated>2026-12-20T00:00:00Z</updated>
     <link href="https://islandirie.github.io/my-rss-feed/daily/2026-12-20.html"/>
-    <content type="html">&lt;p&gt;&lt;b&gt;Quoting Maciej Cegłowski&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Show HN: Xibe – a coding agent that starts in 47ms and uses just 21MB RAM&lt;/b&gt; — Expanding what LLMs can interact with — relevant if you're building or using agentic pipelines. &lt;a href="https://github.com/xibe-ai/xibe"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)&lt;/b&gt; — New or updated LLM releases affect tool choices across your entire stack — from IDE copilots to pipeline automation. &lt;a href="https://simonwillison.net/2026/Dec/19/datasette-io/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code&lt;/b&gt; — New or updated LLM releases affect tool choices across your entire stack — from IDE copilots to pipeline automation. &lt;a href="https://news.ycombinator.com/item?id=50968353"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Don't pay Claude API rates&lt;/b&gt; — New or updated LLM releases affect tool choices across your entire stack — from IDE copilots to pipeline automation. &lt;a href="https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Google’s 2026 year in review: Research breakthroughs for the agentic era&lt;/b&gt; — Agentic tools are changing how software gets built — worth knowing what's newly available and battle-tested. &lt;a href="https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;AI Used to Recover Shredded Documents&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Friday Squid Blogging: Two Hours of Squid&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Adding custom CodeQL queries to Code Scanning&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Understanding evals, Part 1: Machine learning evaluation&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://stackoverflow.blog/2026/12/18/understanding-evals-part-1-machine-learning-evaluation/"&gt;Read&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html"></content>
   </entry>
   <entry>
     <id>tag:my-rss-feed,2026-12-19:daily-digest</id>
@@ -216,13 +220,6 @@
     <title>Daily Digest 2026-11-22: </title>
     <updated>2026-11-22T00:00:00Z</updated>
     <link href="https://islandirie.github.io/my-rss-feed/daily/2026-11-22.html"/>
-    <content type="html"></content>
-  </entry>
-  <entry>
-    <id>tag:my-rss-feed,2026-11-21:daily-digest</id>
-    <title>Daily Digest 2026-11-21: </title>
-    <updated>2026-11-21T00:00:00Z</updated>
-    <link href="https://islandirie.github.io/my-rss-feed/daily/2026-11-21.html"/>
     <content type="html"></content>
   </entry>
 </feed>
