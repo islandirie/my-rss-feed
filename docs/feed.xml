@@ -4,20 +4,30 @@
   <id>https://islandirie.github.io/my-rss-feed/</id>
   <link href="https://islandirie.github.io/my-rss-feed/"/>
   <link rel="self" href="https://islandirie.github.io/my-rss-feed/feed.xml"/>
-  <updated>2026-12-21T07:03:12Z</updated>
+  <updated>2026-12-22T07:06:08Z</updated>
   <author><name>islandirie</name></author>
   <entry>
+    <id>tag:my-rss-feed,2026-12-22:daily-digest</id>
+    <title>Daily Digest 2026-12-22: Beyond one Pod per Agent: Inside Agent Substrate o; Fluid-Sinapis: Intelligent cloud native cache mana; Highlights from Git 2.98</title>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <link href="https://islandirie.github.io/my-rss-feed/daily/2026-12-22.html"/>
+    <content type="html">&lt;p&gt;&lt;b&gt;Beyond one Pod per Agent: Inside Agent Substrate on Kubernetes&lt;/b&gt; — Agentic tools are changing how software gets built — worth knowing what's newly available and battle-tested. &lt;a href="https://www.cncf.io/blog/2026/12/21/beyond-one-pod-per-agent-inside-agent-substrate-on-kubernetes/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Fluid-Sinapis: Intelligent cloud native cache management&lt;/b&gt; — Kubernetes ecosystem changes can surface new operational patterns or affect your existing clusters. &lt;a href="https://www.cncf.io/blog/2026/12/21/fluid-sinapis-intelligent-cloud-native-cache-management/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Highlights from Git 2.98&lt;/b&gt; — New release or open-sourced project — quick scan to see if it belongs in your toolkit. &lt;a href="https://blog.github.com/open-source/git/highlights-from-git-2-98/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you&lt;/b&gt; — New or updated LLM releases affect tool choices across your entire stack — from IDE copilots to pipeline automation. &lt;a href="https://simonwillison.net/2026/Dec/21/claude-5-6/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Can physics fix your LLM's hallucinations?&lt;/b&gt; — New or updated LLM releases affect tool choices across your entire stack — from IDE copilots to pipeline automation. &lt;a href="https://stackoverflow.blog/2026/12/22/can-physics-fix-your-llm-s-hallucinations/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Quoting Artificial Analysis&lt;/b&gt; — New or updated LLM releases affect tool choices across your entire stack — from IDE copilots to pipeline automation. &lt;a href="https://simonwillison.net/2026/Dec/21/artificial-analysis/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Show HN: DeepClause Rules – Prolog-Based Policy Layer for Pi&lt;/b&gt; — New or updated LLM releases affect tool choices across your entire stack — from IDE copilots to pipeline automation. &lt;a href="https://github.com/deepclause/deepclause-rules"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Show HN: App Pain API – ranked pain points from any app's reviews, via MCP&lt;/b&gt; — Expanding what LLMs can interact with — relevant if you're building or using agentic pipelines. &lt;a href="https://hawkmill.com/?src=show-hn"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Show HN: Ursa Agent – a free task scheduler for Windows&lt;/b&gt; — New release or open-sourced project — quick scan to see if it belongs in your toolkit. &lt;a href="https://confound-it.com/ursa"&gt;Read&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <id>tag:my-rss-feed,2026-12-21:daily-digest</id>
-    <title>Daily Digest 2026-12-21: Show HN: Open-source guardrails for AI coding agen; TWiT 1115: AI Ponytail - 81 US Government Agencies; #507 – Anthropic, Claude, Claude Code, AI Agents &amp;</title>
+    <title>Daily Digest 2026-12-21: </title>
     <updated>2026-12-21T00:00:00Z</updated>
     <link href="https://islandirie.github.io/my-rss-feed/daily/2026-12-21.html"/>
-    <content type="html">&lt;p&gt;&lt;b&gt;Show HN: Open-source guardrails for AI coding agents&lt;/b&gt; — New or updated LLM releases affect tool choices across your entire stack — from IDE copilots to pipeline automation. &lt;a href="https://github.com/sigmashakeinc/sigmashake"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;TWiT 1115: AI Ponytail - 81 US Government Agencies Hacked via IIS Vulnerability&lt;/b&gt; — Active threat or newly disclosed vulnerability — assess whether it affects your environment. &lt;a href="https://twit.tv/shows/this-week-in-tech/episodes/1115"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;#507 – Anthropic, Claude, Claude Code, AI Agents &amp;amp; the Future of Programming&lt;/b&gt; — New or updated LLM releases affect tool choices across your entire stack — from IDE copilots to pipeline automation. &lt;a href="https://lexfridman.com/boris-cherny-katelyn-lesse/?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=boris-cherny-katelyn-lesse"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Show HN: SillyBench, A benchmark that tests AI models as cricket tacticians&lt;/b&gt; — Benchmarks cut through the hype — useful for choosing which model or tool to actually rely on. &lt;a href="https://sillybench.com/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Show HN: Pristine SDK – turn any OpenAPI spec into a pristine SDK&lt;/b&gt; — Community-vetted signal from Hacker News — high upvote-to-age ratio means the engineering community found it worth reading. &lt;a href="https://github.com/isaacus-dev/pristine-sdk"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;The Web Component (Datasette Advent Day 20)&lt;/b&gt; — Rust/WASM continue to gain production adoption — worth knowing what's newly ergonomic. &lt;a href="https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://isc.sans.edu/diary/rss/33642"&gt;Read&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html"></content>
   </entry>
   <entry>
     <id>tag:my-rss-feed,2026-12-20:daily-digest</id>
@@ -213,13 +223,6 @@
     <title>Daily Digest 2026-11-23: </title>
     <updated>2026-11-23T00:00:00Z</updated>
     <link href="https://islandirie.github.io/my-rss-feed/daily/2026-11-23.html"/>
-    <content type="html"></content>
-  </entry>
-  <entry>
-    <id>tag:my-rss-feed,2026-11-22:daily-digest</id>
-    <title>Daily Digest 2026-11-22: </title>
-    <updated>2026-11-22T00:00:00Z</updated>
-    <link href="https://islandirie.github.io/my-rss-feed/daily/2026-11-22.html"/>
     <content type="html"></content>
   </entry>
 </feed>
