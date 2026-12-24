@@ -4,23 +4,30 @@
   <id>https://islandirie.github.io/my-rss-feed/</id>
   <link href="https://islandirie.github.io/my-rss-feed/"/>
   <link rel="self" href="https://islandirie.github.io/my-rss-feed/feed.xml"/>
-  <updated>2026-12-23T07:03:29Z</updated>
+  <updated>2026-12-24T07:03:43Z</updated>
   <author><name>islandirie</name></author>
   <entry>
+    <id>tag:my-rss-feed,2026-12-24:daily-digest</id>
+    <title>Daily Digest 2026-12-24: Remediating CVEs across the stack; Kubernetes v1.38: Per-Pod PID Limits in Alpha; A Sonnet for Another Machine</title>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <link href="https://islandirie.github.io/my-rss-feed/daily/2026-12-24.html"/>
+    <content type="html">&lt;p&gt;&lt;b&gt;Remediating CVEs across the stack&lt;/b&gt; — Kubernetes ecosystem changes can surface new operational patterns or affect your existing clusters. &lt;a href="https://www.cncf.io/blog/2026/12/23/remediating-cves-across-the-stack/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Kubernetes v1.38: Per-Pod PID Limits in Alpha&lt;/b&gt; — Kubernetes ecosystem changes can surface new operational patterns or affect your existing clusters. &lt;a href="https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;A Sonnet for Another Machine&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://openai.com/index/surprising-agent-behavior-in-eim1"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Anthropic’s Offer to Fund Biology Research&lt;/b&gt; — New or updated LLM releases affect tool choices across your entire stack — from IDE copilots to pipeline automation. &lt;a href="https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Cloudflare's Responsible AI page stops saying they don't train LLMs on your data&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://news.ycombinator.com/item?id=51016411"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Show HN: 6-Model 100-Case Solar-Term Benchmark and &amp;lt;2ms Zero-Auth BaZi MCP (MIT)&lt;/b&gt; — Expanding what LLMs can interact with — relevant if you're building or using agentic pipelines. &lt;a href="https://github.com/liu17513567-blip/bazi-solar-term-mcp"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Claude 5.6 kills guaranteed JSON outputs and bills you when it fails&lt;/b&gt; — New or updated LLM releases affect tool choices across your entire stack — from IDE copilots to pipeline automation. &lt;a href="https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;The Pragmatic Engineer in 2026&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Mind the gap: Closing the AI trust gap for developers&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;asgi-gzip 0.4&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://simonwillison.net/2026/Dec/22/asgi-gzip/"&gt;Read&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <id>tag:my-rss-feed,2026-12-23:daily-digest</id>
-    <title>Daily Digest 2026-12-23: Ask HN: Where did you move to from Claude Code; llm-anthropic 0.32; Show HN: Freehands – Minimal harness unleashes fro</title>
+    <title>Daily Digest 2026-12-23: </title>
     <updated>2026-12-23T00:00:00Z</updated>
     <link href="https://islandirie.github.io/my-rss-feed/daily/2026-12-23.html"/>
-    <content type="html">&lt;p&gt;&lt;b&gt;Ask HN: Where did you move to from Claude Code&lt;/b&gt; — Agentic tools are changing how software gets built — worth knowing what's newly available and battle-tested. &lt;a href="https://news.ycombinator.com/item?id=51002896"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;llm-anthropic 0.32&lt;/b&gt; — New or updated LLM releases affect tool choices across your entire stack — from IDE copilots to pipeline automation. &lt;a href="https://simonwillison.net/2026/Dec/22/llm-anthropic/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Show HN: Freehands – Minimal harness unleashes frontier models via code modes&lt;/b&gt; — Rust/WASM continue to gain production adoption — worth knowing what's newly ergonomic. &lt;a href="https://github.com/zachgrayio/freehands"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Ask HN: Are you going to stop using Claude at work?&lt;/b&gt; — New or updated LLM releases affect tool choices across your entire stack — from IDE copilots to pipeline automation. &lt;a href="https://news.ycombinator.com/item?id=51010756"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)&lt;/b&gt; — Kubernetes ecosystem changes can surface new operational patterns or affect your existing clusters. &lt;a href="https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)&lt;/b&gt; — Better visibility into your systems — new tooling or standards that reduce MTTR. &lt;a href="https://simonwillison.net/2026/Dec/22/opentelemetry-traces/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;datasette-export-database 0.3a3&lt;/b&gt; — New or updated LLM releases affect tool choices across your entire stack — from IDE copilots to pipeline automation. &lt;a href="https://simonwillison.net/2026/Dec/22/datasette-export-database/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;The Pragmatic Engineer essay challenge: category winners and essays worth reading (Part 2)&lt;/b&gt; — Curated audio for your commute — scan the episode summary to decide if it earns queue time. &lt;a href="https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;KubeCon + CloudNativeCon North America 2026: Observability notes from a 13,000-Kilometer journey to Salt Lake City&lt;/b&gt; — Better visibility into your systems — new tooling or standards that reduce MTTR. &lt;a href="https://www.cncf.io/blog/2026/12/22/kubecon-cloudnativecon-north-america-2026-observability-notes-from-a-13000-kilometer-journey-to-salt-lake-city/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Fragments: December 21&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://martinfowler.com/fragments/2026-12-21.html"&gt;Read&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html"></content>
   </entry>
   <entry>
     <id>tag:my-rss-feed,2026-12-22:daily-digest</id>
@@ -216,13 +223,6 @@
     <title>Daily Digest 2026-11-25: </title>
     <updated>2026-11-25T00:00:00Z</updated>
     <link href="https://islandirie.github.io/my-rss-feed/daily/2026-11-25.html"/>
-    <content type="html"></content>
-  </entry>
-  <entry>
-    <id>tag:my-rss-feed,2026-11-24:daily-digest</id>
-    <title>Daily Digest 2026-11-24: </title>
-    <updated>2026-11-24T00:00:00Z</updated>
-    <link href="https://islandirie.github.io/my-rss-feed/daily/2026-11-24.html"/>
     <content type="html"></content>
   </entry>
 </feed>
