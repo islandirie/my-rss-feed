@@ -4,18 +4,26 @@
   <id>https://islandirie.github.io/my-rss-feed/</id>
   <link href="https://islandirie.github.io/my-rss-feed/"/>
   <link rel="self" href="https://islandirie.github.io/my-rss-feed/feed.xml"/>
-  <updated>2026-12-27T07:03:11Z</updated>
+  <updated>2026-12-28T07:04:05Z</updated>
   <author><name>islandirie</name></author>
   <entry>
+    <id>tag:my-rss-feed,2026-12-28:daily-digest</id>
+    <title>Daily Digest 2026-12-28: Endings and Beginnings; Show HN: Sloppy vibez: iOS local model and agent i; Anthropic trying to hide submissions on HN wrt kil</title>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <link href="https://islandirie.github.io/my-rss-feed/daily/2026-12-28.html"/>
+    <content type="html">&lt;p&gt;&lt;b&gt;Endings and Beginnings&lt;/b&gt; — Agentic tools are changing how software gets built — worth knowing what's newly available and battle-tested. &lt;a href="https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Show HN: Sloppy vibez: iOS local model and agent in iSH sandbox&lt;/b&gt; — Community-vetted signal from Hacker News — high upvote-to-age ratio means the engineering community found it worth reading. &lt;a href="https://github.com/alex0com/AgentiSH"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Anthropic trying to hide submissions on HN wrt kill authority for Claude&lt;/b&gt; — New or updated LLM releases affect tool choices across your entire stack — from IDE copilots to pipeline automation. &lt;a href="https://news.ycombinator.com/item?id=51080871"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Anthropic engineer confirms putting a trojan in Claude Desktop&lt;/b&gt; — New or updated LLM releases affect tool choices across your entire stack — from IDE copilots to pipeline automation. &lt;a href="https://twitter.com/addyosmani/status/2137276318526148657"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;You Can't Force People to Fix Things: An Interview with Colin Percival&lt;/b&gt; — Curated audio for your commute — scan the episode summary to decide if it earns queue time. &lt;a href="https://simonwillison.net/2026/Dec/27/hn-51072289/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Publishing Git repos with a static site generator&lt;/b&gt; — New release or open-sourced project — quick scan to see if it belongs in your toolkit. &lt;a href="https://simonwillison.net/2026/Dec/27/git-repos-static/"&gt;Read&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <id>tag:my-rss-feed,2026-12-27:daily-digest</id>
-    <title>Daily Digest 2026-12-27: Show HN: Coevon – Zero-LLM repo map and scope guar; Show HN: UnitySvc – A marketplace for services too; Ask HN: What is with the whole stop reading code p</title>
+    <title>Daily Digest 2026-12-27: </title>
     <updated>2026-12-27T00:00:00Z</updated>
     <link href="https://islandirie.github.io/my-rss-feed/daily/2026-12-27.html"/>
-    <content type="html">&lt;p&gt;&lt;b&gt;Show HN: Coevon – Zero-LLM repo map and scope guard for AI coding agents&lt;/b&gt; — New or updated LLM releases affect tool choices across your entire stack — from IDE copilots to pipeline automation. &lt;a href="https://github.com/rockpunkgod/coevon"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Show HN: UnitySvc – A marketplace for services too small for a subscription&lt;/b&gt; — Agentic tools are changing how software gets built — worth knowing what's newly available and battle-tested. &lt;a href="https://unitysvc.com/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Ask HN: What is with the whole stop reading code posts?&lt;/b&gt; — New or updated LLM releases affect tool choices across your entire stack — from IDE copilots to pipeline automation. &lt;a href="https://news.ycombinator.com/item?id=51063238"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;datasette-sparklines 0.1&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://simonwillison.net/2026/Dec/25/datasette-sparklines/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;When can you retire a signing algorithm?&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://www.cncf.io/blog/2026/12/25/when-can-you-retire-a-signing-algorithm/"&gt;Read&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html"></content>
   </entry>
   <entry>
     <id>tag:my-rss-feed,2026-12-26:daily-digest</id>
@@ -211,13 +219,6 @@
     <title>Daily Digest 2026-11-29: </title>
     <updated>2026-11-29T00:00:00Z</updated>
     <link href="https://islandirie.github.io/my-rss-feed/daily/2026-11-29.html"/>
-    <content type="html"></content>
-  </entry>
-  <entry>
-    <id>tag:my-rss-feed,2026-11-28:daily-digest</id>
-    <title>Daily Digest 2026-11-28: </title>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <link href="https://islandirie.github.io/my-rss-feed/daily/2026-11-28.html"/>
     <content type="html"></content>
   </entry>
 </feed>
