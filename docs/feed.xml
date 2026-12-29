@@ -4,19 +4,29 @@
   <id>https://islandirie.github.io/my-rss-feed/</id>
   <link href="https://islandirie.github.io/my-rss-feed/"/>
   <link rel="self" href="https://islandirie.github.io/my-rss-feed/feed.xml"/>
-  <updated>2026-12-28T07:04:05Z</updated>
+  <updated>2026-12-29T07:03:11Z</updated>
   <author><name>islandirie</name></author>
   <entry>
+    <id>tag:my-rss-feed,2026-12-29:daily-digest</id>
+    <title>Daily Digest 2026-12-29: Show HN: AntiTox Code VS Code extension is live: A; Show HN: Open Marketing Agency – Autonomous SEO, S; Show HN: Orbitscale – Run multiple AOFs on your in</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://islandirie.github.io/my-rss-feed/daily/2026-12-29.html"/>
+    <content type="html">&lt;p&gt;&lt;b&gt;Show HN: AntiTox Code VS Code extension is live: AI coding agents in your editor&lt;/b&gt; — New or updated LLM releases affect tool choices across your entire stack — from IDE copilots to pipeline automation. &lt;a href="https://github.com/Spidertox-Labs/Antitox-vscode-extension"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Show HN: Open Marketing Agency – Autonomous SEO, Social, UGC, Launches on Hermes&lt;/b&gt; — Agentic tools are changing how software gets built — worth knowing what's newly available and battle-tested. &lt;a href="https://github.com/useoma/openmarketing.agency"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Show HN: Orbitscale – Run multiple AOFs on your infra before the attackers do&lt;/b&gt; — Agentic tools are changing how software gets built — worth knowing what's newly available and battle-tested. &lt;a href="https://github.com/orbitscale-oss/orbitscale"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Policy as code for multi-tenant AI inference with Kyverno and the Gateway API&lt;/b&gt; — Kubernetes ecosystem changes can surface new operational patterns or affect your existing clusters. &lt;a href="https://www.cncf.io/blog/2026/12/28/policy-as-code-for-multi-tenant-ai-inference-with-kyverno-and-the-gateway-api/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Is that allowed? Authentication and authorization in Model Context Protocol&lt;/b&gt; — Expanding what LLMs can interact with — relevant if you're building or using agentic pipelines. &lt;a href="https://stackoverflow.blog/2026/12/28/is-that-allowed-authentication-and-authorization-in-model-context-protocol/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;What about Bob? The coding agent with governance baked in&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://stackoverflow.blog/2026/12/29/what-about-bob-the-coding-agent-with-governance-baked-in/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Re-architecting GitHub’s DNS: Building a simpler, more resilient stack&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Backdoor in Debian Linux&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;6 ways to stick to your 2027 resolutions with Search&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"&gt;Read&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <id>tag:my-rss-feed,2026-12-28:daily-digest</id>
-    <title>Daily Digest 2026-12-28: Endings and Beginnings; Show HN: Sloppy vibez: iOS local model and agent i; Anthropic trying to hide submissions on HN wrt kil</title>
+    <title>Daily Digest 2026-12-28: </title>
     <updated>2026-12-28T00:00:00Z</updated>
     <link href="https://islandirie.github.io/my-rss-feed/daily/2026-12-28.html"/>
-    <content type="html">&lt;p&gt;&lt;b&gt;Endings and Beginnings&lt;/b&gt; — Agentic tools are changing how software gets built — worth knowing what's newly available and battle-tested. &lt;a href="https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Show HN: Sloppy vibez: iOS local model and agent in iSH sandbox&lt;/b&gt; — Community-vetted signal from Hacker News — high upvote-to-age ratio means the engineering community found it worth reading. &lt;a href="https://github.com/alex0com/AgentiSH"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Anthropic trying to hide submissions on HN wrt kill authority for Claude&lt;/b&gt; — New or updated LLM releases affect tool choices across your entire stack — from IDE copilots to pipeline automation. &lt;a href="https://news.ycombinator.com/item?id=51080871"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Anthropic engineer confirms putting a trojan in Claude Desktop&lt;/b&gt; — New or updated LLM releases affect tool choices across your entire stack — from IDE copilots to pipeline automation. &lt;a href="https://twitter.com/addyosmani/status/2137276318526148657"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;You Can't Force People to Fix Things: An Interview with Colin Percival&lt;/b&gt; — Curated audio for your commute — scan the episode summary to decide if it earns queue time. &lt;a href="https://simonwillison.net/2026/Dec/27/hn-51072289/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Publishing Git repos with a static site generator&lt;/b&gt; — New release or open-sourced project — quick scan to see if it belongs in your toolkit. &lt;a href="https://simonwillison.net/2026/Dec/27/git-repos-static/"&gt;Read&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html"></content>
   </entry>
   <entry>
     <id>tag:my-rss-feed,2026-12-27:daily-digest</id>
@@ -212,13 +222,6 @@
     <title>Daily Digest 2026-11-30: </title>
     <updated>2026-11-30T00:00:00Z</updated>
     <link href="https://islandirie.github.io/my-rss-feed/daily/2026-11-30.html"/>
-    <content type="html"></content>
-  </entry>
-  <entry>
-    <id>tag:my-rss-feed,2026-11-29:daily-digest</id>
-    <title>Daily Digest 2026-11-29: </title>
-    <updated>2026-11-29T00:00:00Z</updated>
-    <link href="https://islandirie.github.io/my-rss-feed/daily/2026-11-29.html"/>
     <content type="html"></content>
   </entry>
 </feed>
