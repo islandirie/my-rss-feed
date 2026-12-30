@@ -4,22 +4,30 @@
   <id>https://islandirie.github.io/my-rss-feed/</id>
   <link href="https://islandirie.github.io/my-rss-feed/"/>
   <link rel="self" href="https://islandirie.github.io/my-rss-feed/feed.xml"/>
-  <updated>2026-12-29T07:03:11Z</updated>
+  <updated>2026-12-30T07:03:14Z</updated>
   <author><name>islandirie</name></author>
   <entry>
+    <id>tag:my-rss-feed,2026-12-30:daily-digest</id>
+    <title>Daily Digest 2026-12-30: Running shared MCP memory for coding agents on Kub; Niels Provos on bcrypt, honeypots, AI agents, and ; Show HN: Fincept – open-source finance terminal op</title>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://islandirie.github.io/my-rss-feed/daily/2026-12-30.html"/>
+    <content type="html">&lt;p&gt;&lt;b&gt;Running shared MCP memory for coding agents on Kubernetes: Stateless replicas, lease coordination, and guardrails&lt;/b&gt; — Expanding what LLMs can interact with — relevant if you're building or using agentic pipelines. &lt;a href="https://www.cncf.io/blog/2026/12/29/running-shared-mcp-memory-for-coding-agents-on-kubernetes-stateless-replicas-lease-coordination-and-guardrails/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong&lt;/b&gt; — Active threat or newly disclosed vulnerability — assess whether it affects your environment. &lt;a href="https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Show HN: Fincept – open-source finance terminal operated by AI agents&lt;/b&gt; — Agentic tools are changing how software gets built — worth knowing what's newly available and battle-tested. &lt;a href="https://github.com/Fincept-Corporation/FinceptTerminal"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Show HN: Ru-skydive – Native Rust Windows AI agent (84.5% WAA) and MCP server&lt;/b&gt; — Agentic tools are changing how software gets built — worth knowing what's newly available and battle-tested. &lt;a href="https://github.com/uniteonline/ru-open-skydive"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations&lt;/b&gt; — Kubernetes ecosystem changes can surface new operational patterns or affect your existing clusters. &lt;a href="https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Show HN: Turn normal English into instructions for AI code-writing software&lt;/b&gt; — New or updated LLM releases affect tool choices across your entire stack — from IDE copilots to pipeline automation. &lt;a href="https://github.com/OpenComets/velocity-skills"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Scan or Attack&amp;amp;#x3f; 51 ToolShell Requests Hit My Honeypot &amp;amp;#x5b;Guest Diary&amp;amp;#x5d;, (Tue, Dec 29th)&lt;/b&gt; — Active threat or newly disclosed vulnerability — assess whether it affects your environment. &lt;a href="https://isc.sans.edu/diary/rss/33658"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;TWiT 1116: Biggest Tech Moments of 2026 - Looking Back at the Year in Technology&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://twit.tv/shows/this-week-in-tech/episodes/1116"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;60 of our biggest announcements in 2026&lt;/b&gt; — New or updated LLM releases affect tool choices across your entire stack — from IDE copilots to pipeline automation. &lt;a href="https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Perplexity’s AI Agent Infrastructure&lt;/b&gt; — Agentic tools are changing how software gets built — worth knowing what's newly available and battle-tested. &lt;a href="https://softwareengineeringdaily.com/podcasts/perplexitys-ai-agent-infrastructure/"&gt;Read&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <id>tag:my-rss-feed,2026-12-29:daily-digest</id>
-    <title>Daily Digest 2026-12-29: Show HN: AntiTox Code VS Code extension is live: A; Show HN: Open Marketing Agency – Autonomous SEO, S; Show HN: Orbitscale – Run multiple AOFs on your in</title>
+    <title>Daily Digest 2026-12-29: </title>
     <updated>2026-12-29T00:00:00Z</updated>
     <link href="https://islandirie.github.io/my-rss-feed/daily/2026-12-29.html"/>
-    <content type="html">&lt;p&gt;&lt;b&gt;Show HN: AntiTox Code VS Code extension is live: AI coding agents in your editor&lt;/b&gt; — New or updated LLM releases affect tool choices across your entire stack — from IDE copilots to pipeline automation. &lt;a href="https://github.com/Spidertox-Labs/Antitox-vscode-extension"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Show HN: Open Marketing Agency – Autonomous SEO, Social, UGC, Launches on Hermes&lt;/b&gt; — Agentic tools are changing how software gets built — worth knowing what's newly available and battle-tested. &lt;a href="https://github.com/useoma/openmarketing.agency"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Show HN: Orbitscale – Run multiple AOFs on your infra before the attackers do&lt;/b&gt; — Agentic tools are changing how software gets built — worth knowing what's newly available and battle-tested. &lt;a href="https://github.com/orbitscale-oss/orbitscale"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Policy as code for multi-tenant AI inference with Kyverno and the Gateway API&lt;/b&gt; — Kubernetes ecosystem changes can surface new operational patterns or affect your existing clusters. &lt;a href="https://www.cncf.io/blog/2026/12/28/policy-as-code-for-multi-tenant-ai-inference-with-kyverno-and-the-gateway-api/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Is that allowed? Authentication and authorization in Model Context Protocol&lt;/b&gt; — Expanding what LLMs can interact with — relevant if you're building or using agentic pipelines. &lt;a href="https://stackoverflow.blog/2026/12/28/is-that-allowed-authentication-and-authorization-in-model-context-protocol/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;What about Bob? The coding agent with governance baked in&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://stackoverflow.blog/2026/12/29/what-about-bob-the-coding-agent-with-governance-baked-in/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Re-architecting GitHub’s DNS: Building a simpler, more resilient stack&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Backdoor in Debian Linux&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;6 ways to stick to your 2027 resolutions with Search&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"&gt;Read&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html"></content>
   </entry>
   <entry>
     <id>tag:my-rss-feed,2026-12-28:daily-digest</id>
@@ -215,13 +223,6 @@
     <title>Daily Digest 2026-12-01: </title>
     <updated>2026-12-01T00:00:00Z</updated>
     <link href="https://islandirie.github.io/my-rss-feed/daily/2026-12-01.html"/>
-    <content type="html"></content>
-  </entry>
-  <entry>
-    <id>tag:my-rss-feed,2026-11-30:daily-digest</id>
-    <title>Daily Digest 2026-11-30: </title>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <link href="https://islandirie.github.io/my-rss-feed/daily/2026-11-30.html"/>
     <content type="html"></content>
   </entry>
 </feed>
