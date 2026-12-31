@@ -4,23 +4,30 @@
   <id>https://islandirie.github.io/my-rss-feed/</id>
   <link href="https://islandirie.github.io/my-rss-feed/"/>
   <link rel="self" href="https://islandirie.github.io/my-rss-feed/feed.xml"/>
-  <updated>2026-12-30T07:03:14Z</updated>
+  <updated>2026-12-31T07:03:13Z</updated>
   <author><name>islandirie</name></author>
   <entry>
+    <id>tag:my-rss-feed,2026-12-31:daily-digest</id>
+    <title>Daily Digest 2026-12-31: Quoting Helen Toner; Show HN: Realdetector MCP – Reality check and inje; Pull once, serve every replica: faster vLLM model </title>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <link href="https://islandirie.github.io/my-rss-feed/daily/2026-12-31.html"/>
+    <content type="html">&lt;p&gt;&lt;b&gt;Quoting Helen Toner&lt;/b&gt; — New or updated LLM releases affect tool choices across your entire stack — from IDE copilots to pipeline automation. &lt;a href="https://simonwillison.net/2026/Dec/30/helen-toner/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Show HN: Realdetector MCP – Reality check and injection firewall for AI agents&lt;/b&gt; — Agentic tools are changing how software gets built — worth knowing what's newly available and battle-tested. &lt;a href="https://realdetector.ai/agents"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Pull once, serve every replica: faster vLLM model loading with MatrixHub&lt;/b&gt; — New release or open-sourced project — quick scan to see if it belongs in your toolkit. &lt;a href="https://www.cncf.io/blog/2026/12/30/pull-once-serve-every-replica-faster-vllm-model-loading-with-matrixhub/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Datasette video advent calendar retrospective&lt;/b&gt; — New release or open-sourced project — quick scan to see if it belongs in your toolkit. &lt;a href="https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Show HN: Sgyal – Local AI for Mac/Linux with a scanner for Claude trackers&lt;/b&gt; — New or updated LLM releases affect tool choices across your entire stack — from IDE copilots to pipeline automation. &lt;a href="https://sgyal.ai/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Quoting Amos Wenger&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://simonwillison.net/2026/Dec/30/amos-wenger/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Show HN: Prometheus.md – bring Robert Anton Wilson's eight circuits to AI agents&lt;/b&gt; — Community-vetted signal from Hacker News — high upvote-to-age ratio means the engineering community found it worth reading. &lt;a href="https://github.com/eliyastein/prometheus.md"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Happy 17th Birthday to KrebsOnSecurity.com&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Coding agents, automation, and Git under the hood: Top blog posts of 2026&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Building shared coding guidelines for AI (and people too)&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://stackoverflow.blog/2026/12/30/coding-guidelines-for-ai-agents-and-people-too/"&gt;Read&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <id>tag:my-rss-feed,2026-12-30:daily-digest</id>
-    <title>Daily Digest 2026-12-30: Running shared MCP memory for coding agents on Kub; Niels Provos on bcrypt, honeypots, AI agents, and ; Show HN: Fincept – open-source finance terminal op</title>
+    <title>Daily Digest 2026-12-30: </title>
     <updated>2026-12-30T00:00:00Z</updated>
     <link href="https://islandirie.github.io/my-rss-feed/daily/2026-12-30.html"/>
-    <content type="html">&lt;p&gt;&lt;b&gt;Running shared MCP memory for coding agents on Kubernetes: Stateless replicas, lease coordination, and guardrails&lt;/b&gt; — Expanding what LLMs can interact with — relevant if you're building or using agentic pipelines. &lt;a href="https://www.cncf.io/blog/2026/12/29/running-shared-mcp-memory-for-coding-agents-on-kubernetes-stateless-replicas-lease-coordination-and-guardrails/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong&lt;/b&gt; — Active threat or newly disclosed vulnerability — assess whether it affects your environment. &lt;a href="https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Show HN: Fincept – open-source finance terminal operated by AI agents&lt;/b&gt; — Agentic tools are changing how software gets built — worth knowing what's newly available and battle-tested. &lt;a href="https://github.com/Fincept-Corporation/FinceptTerminal"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Show HN: Ru-skydive – Native Rust Windows AI agent (84.5% WAA) and MCP server&lt;/b&gt; — Agentic tools are changing how software gets built — worth knowing what's newly available and battle-tested. &lt;a href="https://github.com/uniteonline/ru-open-skydive"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations&lt;/b&gt; — Kubernetes ecosystem changes can surface new operational patterns or affect your existing clusters. &lt;a href="https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Show HN: Turn normal English into instructions for AI code-writing software&lt;/b&gt; — New or updated LLM releases affect tool choices across your entire stack — from IDE copilots to pipeline automation. &lt;a href="https://github.com/OpenComets/velocity-skills"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Scan or Attack&amp;amp;#x3f; 51 ToolShell Requests Hit My Honeypot &amp;amp;#x5b;Guest Diary&amp;amp;#x5d;, (Tue, Dec 29th)&lt;/b&gt; — Active threat or newly disclosed vulnerability — assess whether it affects your environment. &lt;a href="https://isc.sans.edu/diary/rss/33658"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;TWiT 1116: Biggest Tech Moments of 2026 - Looking Back at the Year in Technology&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://twit.tv/shows/this-week-in-tech/episodes/1116"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;60 of our biggest announcements in 2026&lt;/b&gt; — New or updated LLM releases affect tool choices across your entire stack — from IDE copilots to pipeline automation. &lt;a href="https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Perplexity’s AI Agent Infrastructure&lt;/b&gt; — Agentic tools are changing how software gets built — worth knowing what's newly available and battle-tested. &lt;a href="https://softwareengineeringdaily.com/podcasts/perplexitys-ai-agent-infrastructure/"&gt;Read&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html"></content>
   </entry>
   <entry>
     <id>tag:my-rss-feed,2026-12-29:daily-digest</id>
@@ -216,13 +223,6 @@
     <title>Daily Digest 2026-12-02: </title>
     <updated>2026-12-02T00:00:00Z</updated>
     <link href="https://islandirie.github.io/my-rss-feed/daily/2026-12-02.html"/>
-    <content type="html"></content>
-  </entry>
-  <entry>
-    <id>tag:my-rss-feed,2026-12-01:daily-digest</id>
-    <title>Daily Digest 2026-12-01: </title>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <link href="https://islandirie.github.io/my-rss-feed/daily/2026-12-01.html"/>
     <content type="html"></content>
   </entry>
 </feed>
