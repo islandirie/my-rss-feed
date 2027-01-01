@@ -4,23 +4,30 @@
   <id>https://islandirie.github.io/my-rss-feed/</id>
   <link href="https://islandirie.github.io/my-rss-feed/"/>
   <link rel="self" href="https://islandirie.github.io/my-rss-feed/feed.xml"/>
-  <updated>2026-12-31T07:03:13Z</updated>
+  <updated>2027-01-01T07:03:02Z</updated>
   <author><name>islandirie</name></author>
   <entry>
+    <id>tag:my-rss-feed,2027-01-01:daily-digest</id>
+    <title>Daily Digest 2027-01-01: Grok 5 and River-1-Base; Show HN: Delvy – local MCP gate for test integrity; unkernel</title>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <link href="https://islandirie.github.io/my-rss-feed/daily/2027-01-01.html"/>
+    <content type="html">&lt;p&gt;&lt;b&gt;Grok 5 and River-1-Base&lt;/b&gt; — New or updated LLM releases affect tool choices across your entire stack — from IDE copilots to pipeline automation. &lt;a href="https://simonwillison.net/2026/Dec/31/grok-5-river-1/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Show HN: Delvy – local MCP gate for test integrity and review before agent PRs&lt;/b&gt; — New or updated LLM releases affect tool choices across your entire stack — from IDE copilots to pipeline automation. &lt;a href="https://github.com/anshghone44-dotcom/Delvy-demo"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;unkernel&lt;/b&gt; — Rust/WASM continue to gain production adoption — worth knowing what's newly ergonomic. &lt;a href="https://simonwillison.net/2026/Dec/31/unkernel/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Show HN: A ~1400 ELO chess engine in a single HTML/CSS file. No JavaScript/WASM&lt;/b&gt; — New or updated LLM releases affect tool choices across your entire stack — from IDE copilots to pipeline automation. &lt;a href="https://github.com/mitchazj/pure-css-chess"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Show HN: AgentHire – 119 skills your AI agent can buy per call with USDC (x402)&lt;/b&gt; — Agentic tools are changing how software gets built — worth knowing what's newly available and battle-tested. &lt;a href="https://agenthire.cc"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Kubernetes v1.38: Reporting Node Drain Progress&lt;/b&gt; — Kubernetes ecosystem changes can surface new operational patterns or affect your existing clusters. &lt;a href="https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Engineering coffee orders over GraphQL&lt;/b&gt; — Expanding what LLMs can interact with — relevant if you're building or using agentic pipelines. &lt;a href="https://stackoverflow.blog/2027/01/01/engineering-coffee-orders-over-graphql/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Engineering a Payments Platform at Capital One&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://softwareengineeringdaily.com/podcasts/engineering-a-payments-platform-at-capital-one/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Quoting Ben Collins&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://simonwillison.net/2027/Jan/1/ben-collins/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st)&lt;/b&gt; — Curated audio for your commute — scan the episode summary to decide if it earns queue time. &lt;a href="https://isc.sans.edu/diary/rss/33664"&gt;Read&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <id>tag:my-rss-feed,2026-12-31:daily-digest</id>
-    <title>Daily Digest 2026-12-31: Quoting Helen Toner; Show HN: Realdetector MCP – Reality check and inje; Pull once, serve every replica: faster vLLM model </title>
+    <title>Daily Digest 2026-12-31: </title>
     <updated>2026-12-31T00:00:00Z</updated>
     <link href="https://islandirie.github.io/my-rss-feed/daily/2026-12-31.html"/>
-    <content type="html">&lt;p&gt;&lt;b&gt;Quoting Helen Toner&lt;/b&gt; — New or updated LLM releases affect tool choices across your entire stack — from IDE copilots to pipeline automation. &lt;a href="https://simonwillison.net/2026/Dec/30/helen-toner/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Show HN: Realdetector MCP – Reality check and injection firewall for AI agents&lt;/b&gt; — Agentic tools are changing how software gets built — worth knowing what's newly available and battle-tested. &lt;a href="https://realdetector.ai/agents"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Pull once, serve every replica: faster vLLM model loading with MatrixHub&lt;/b&gt; — New release or open-sourced project — quick scan to see if it belongs in your toolkit. &lt;a href="https://www.cncf.io/blog/2026/12/30/pull-once-serve-every-replica-faster-vllm-model-loading-with-matrixhub/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Datasette video advent calendar retrospective&lt;/b&gt; — New release or open-sourced project — quick scan to see if it belongs in your toolkit. &lt;a href="https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Show HN: Sgyal – Local AI for Mac/Linux with a scanner for Claude trackers&lt;/b&gt; — New or updated LLM releases affect tool choices across your entire stack — from IDE copilots to pipeline automation. &lt;a href="https://sgyal.ai/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Quoting Amos Wenger&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://simonwillison.net/2026/Dec/30/amos-wenger/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Show HN: Prometheus.md – bring Robert Anton Wilson's eight circuits to AI agents&lt;/b&gt; — Community-vetted signal from Hacker News — high upvote-to-age ratio means the engineering community found it worth reading. &lt;a href="https://github.com/eliyastein/prometheus.md"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Happy 17th Birthday to KrebsOnSecurity.com&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Coding agents, automation, and Git under the hood: Top blog posts of 2026&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Building shared coding guidelines for AI (and people too)&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://stackoverflow.blog/2026/12/30/coding-guidelines-for-ai-agents-and-people-too/"&gt;Read&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html"></content>
   </entry>
   <entry>
     <id>tag:my-rss-feed,2026-12-30:daily-digest</id>
@@ -216,13 +223,6 @@
     <title>Daily Digest 2026-12-03: </title>
     <updated>2026-12-03T00:00:00Z</updated>
     <link href="https://islandirie.github.io/my-rss-feed/daily/2026-12-03.html"/>
-    <content type="html"></content>
-  </entry>
-  <entry>
-    <id>tag:my-rss-feed,2026-12-02:daily-digest</id>
-    <title>Daily Digest 2026-12-02: </title>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <link href="https://islandirie.github.io/my-rss-feed/daily/2026-12-02.html"/>
     <content type="html"></content>
   </entry>
 </feed>
