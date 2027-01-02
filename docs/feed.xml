@@ -4,23 +4,29 @@
   <id>https://islandirie.github.io/my-rss-feed/</id>
   <link href="https://islandirie.github.io/my-rss-feed/"/>
   <link rel="self" href="https://islandirie.github.io/my-rss-feed/feed.xml"/>
-  <updated>2027-01-01T07:03:02Z</updated>
+  <updated>2027-01-02T07:02:52Z</updated>
   <author><name>islandirie</name></author>
   <entry>
+    <id>tag:my-rss-feed,2027-01-02:daily-digest</id>
+    <title>Daily Digest 2027-01-02: Show HN: Orthotile – Run any model on 20,000px aer; Show HN: Checkvalve – Local-first Rust security pr; Ask HN: What tools are you using to avoid AI lock </title>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <link href="https://islandirie.github.io/my-rss-feed/daily/2027-01-02.html"/>
+    <content type="html">&lt;p&gt;&lt;b&gt;Show HN: Orthotile – Run any model on 20,000px aerial images too big for memory&lt;/b&gt; — New release or open-sourced project — quick scan to see if it belongs in your toolkit. &lt;a href="https://github.com/abhiTronix/Orthotile"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Show HN: Checkvalve – Local-first Rust security proxy and MCP sandbox&lt;/b&gt; — Expanding what LLMs can interact with — relevant if you're building or using agentic pipelines. &lt;a href="https://github.com/GautamSharma-coder/checkvalve"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Ask HN: What tools are you using to avoid AI lock in?&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://news.ycombinator.com/item?id=51147014"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;2026 in LLMs: The year of tools in a loop&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://simonwillison.net/2027/Jan/1/2026-in-llms/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;No Dumb Questions: What is an MCP server and why do I care?&lt;/b&gt; — Expanding what LLMs can interact with — relevant if you're building or using agentic pipelines. &lt;a href="https://stackoverflow.blog/2027/01/01/no-dumb-questions-mcp/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://isc.sans.edu/diary/rss/33666"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Friday Squid Blogging: New Information on Prehistoric Squid Ancestors&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://www.schneier.com/blog/archives/2027/01/friday-squid-blogging-new-information-on-prehistoric-squid-ancestors.html"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Why demand for code is infinite: How AI creates more developer jobs&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://stackoverflow.blog/2026/12/31/why-demand-for-code-is-infinite-how-ai-creates-more-developer-jobs/"&gt;Read&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;#508 – AI Breaking Cryptography, Encryption, Security, Hacking, Spying &amp;amp; Privacy&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://lexfridman.com/bruce-schneier/?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=bruce-schneier"&gt;Read&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <id>tag:my-rss-feed,2027-01-01:daily-digest</id>
-    <title>Daily Digest 2027-01-01: Grok 5 and River-1-Base; Show HN: Delvy – local MCP gate for test integrity; unkernel</title>
+    <title>Daily Digest 2027-01-01: </title>
     <updated>2027-01-01T00:00:00Z</updated>
     <link href="https://islandirie.github.io/my-rss-feed/daily/2027-01-01.html"/>
-    <content type="html">&lt;p&gt;&lt;b&gt;Grok 5 and River-1-Base&lt;/b&gt; — New or updated LLM releases affect tool choices across your entire stack — from IDE copilots to pipeline automation. &lt;a href="https://simonwillison.net/2026/Dec/31/grok-5-river-1/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Show HN: Delvy – local MCP gate for test integrity and review before agent PRs&lt;/b&gt; — New or updated LLM releases affect tool choices across your entire stack — from IDE copilots to pipeline automation. &lt;a href="https://github.com/anshghone44-dotcom/Delvy-demo"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;unkernel&lt;/b&gt; — Rust/WASM continue to gain production adoption — worth knowing what's newly ergonomic. &lt;a href="https://simonwillison.net/2026/Dec/31/unkernel/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Show HN: A ~1400 ELO chess engine in a single HTML/CSS file. No JavaScript/WASM&lt;/b&gt; — New or updated LLM releases affect tool choices across your entire stack — from IDE copilots to pipeline automation. &lt;a href="https://github.com/mitchazj/pure-css-chess"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Show HN: AgentHire – 119 skills your AI agent can buy per call with USDC (x402)&lt;/b&gt; — Agentic tools are changing how software gets built — worth knowing what's newly available and battle-tested. &lt;a href="https://agenthire.cc"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Kubernetes v1.38: Reporting Node Drain Progress&lt;/b&gt; — Kubernetes ecosystem changes can surface new operational patterns or affect your existing clusters. &lt;a href="https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Engineering coffee orders over GraphQL&lt;/b&gt; — Expanding what LLMs can interact with — relevant if you're building or using agentic pipelines. &lt;a href="https://stackoverflow.blog/2027/01/01/engineering-coffee-orders-over-graphql/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Engineering a Payments Platform at Capital One&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://softwareengineeringdaily.com/podcasts/engineering-a-payments-platform-at-capital-one/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;Quoting Ben Collins&lt;/b&gt; — Flagged as relevant to your interests — read the summary to decide if it's worth your time. &lt;a href="https://simonwillison.net/2027/Jan/1/ben-collins/"&gt;Read&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st)&lt;/b&gt; — Curated audio for your commute — scan the episode summary to decide if it earns queue time. &lt;a href="https://isc.sans.edu/diary/rss/33664"&gt;Read&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html"></content>
   </entry>
   <entry>
     <id>tag:my-rss-feed,2026-12-31:daily-digest</id>
@@ -216,13 +222,6 @@
     <title>Daily Digest 2026-12-04: </title>
     <updated>2026-12-04T00:00:00Z</updated>
     <link href="https://islandirie.github.io/my-rss-feed/daily/2026-12-04.html"/>
-    <content type="html"></content>
-  </entry>
-  <entry>
-    <id>tag:my-rss-feed,2026-12-03:daily-digest</id>
-    <title>Daily Digest 2026-12-03: </title>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <link href="https://islandirie.github.io/my-rss-feed/daily/2026-12-03.html"/>
     <content type="html"></content>
   </entry>
 </feed>
